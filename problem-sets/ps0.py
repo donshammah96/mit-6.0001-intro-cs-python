@@ -1,16 +1,16 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Sun Dec 13 21:16:07 2026
-
-@author: Don Shammah Nyareso
-"""
 # Problem Set 0
 # Name: Don Shammah Nyareso
+# Collaborators: None
 # Time Spent: 5:00
 
 from numpy import log2
 
-x = int(input("Enter number x: "))
-y = int(input("Enter number y: "))
-print(x**y)
-print(log2(x))
+def main():
+    x = int(input("Enter number x: "))
+    y = int(input("Enter number y: "))
+    print(f"x**y = {x**y}")
+    print(f"log2(x) = {log2(x):g}")
+    
+if __name__=="__main__":
+    main()
